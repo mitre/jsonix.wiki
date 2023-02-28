@@ -19,3 +19,7 @@ If changes to `nodejs/scripts` occur:
 - Name of Release title should match version number
 - Click **Generate release notes** button to pull in change log
 - Click **Publish release**
+
+## Validate Publish
+
+Navigate to the [NPM Mitre's JSONIX page](https://www.npmjs.com/package/@mitre/jsonix) to verify the version reflected is updated
