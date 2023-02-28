@@ -14,5 +14,8 @@ If changes to `nodejs/scripts` occur:
 - Save and Commit file to master
 - Navigate to Releases [Page](https://github.com/mitre/jsonix/releases)
 - Click **Draft a new release** button
-- Name release tag matching the version found in `nodejs/scripts/package.json`
-- Click **Release**
+- Click **Choose a tag** dropdown
+- Create a new tag matching the version found in `nodejs/scripts/package.json`
+- Name of Release title should match version number
+- Click **Generate release notes** button to pull in change log
+- Click **Publish release**
