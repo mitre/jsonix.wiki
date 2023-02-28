@@ -1,1 +1,18 @@
-Creating a Release
+
+## Creating a Release
+
+### Check for differences and merge latest PRs *(if applicable)*
+
+**Check if there are any current PRs that can be approved and merged.**
+
+**Check if there are changes to nodejs/scripts** *(this is the directory that is packaged through npm)* **to repo since last release**
+- pull down current `master` branch
+- run `git diff <release_number> master nodejs/scripts`
+
+If changes to `nodejs/scripts` occur:
+- Edit `nodejs/scripts/package.json` to increase the version PATCH number by 1
+- Save and Commit file to master
+- Navigate to Releases [Page](https://github.com/mitre/jsonix/releases)
+- Click **Draft a new release** button
+- Name release tag matching the version found in `nodejs/scripts/package.json`
+- Click **Release**
