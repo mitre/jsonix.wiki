@@ -7,7 +7,7 @@
 
 **Check if there are changes to nodejs/scripts** *(this is the directory that is packaged through npm)* **to repo since last release**
 - pull down current `master` branch
-- run `git diff <release_number> master nodejs/scripts`
+- run `git diff <latest_release_tag> master nodejs/scripts`
 
 If changes to `nodejs/scripts` occur:
 - Edit `nodejs/scripts/package.json` to increase the version PATCH number by 1
