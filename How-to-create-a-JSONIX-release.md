@@ -22,5 +22,5 @@ If changes to `nodejs/scripts` occur:
 
 ## Validate Publish
 
-- Navigate to the [Actions page](https://github.com/mitre/jsonix/actions) to validate the event was successful
+- Navigate to the [Actions page](https://github.com/mitre/jsonix/actions/workflows/push-to-npm.yml) to validate the event was successful
 - Navigate to the [NPM Mitre's JSONIX page](https://www.npmjs.com/package/@mitre/jsonix) to verify the version reflected is updated
