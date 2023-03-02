@@ -10,7 +10,7 @@
 - run `git diff <latest_release_tag> master nodejs/scripts`
 
 If changes to `nodejs/scripts` occur:
-- Edit `nodejs/scripts/package.json` to increase the version considering the syntax MAJOR.MINOR.PATCH
+- Edit `nodejs/scripts/package.json` to increase the version considering the semver MAJOR.MINOR.PATCH
 - Save and Commit file to master
 - Navigate to Releases [Page](https://github.com/mitre/jsonix/releases)
 - Click **Draft a new release** button
