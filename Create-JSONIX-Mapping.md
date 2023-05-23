@@ -1,13 +1,17 @@
 # Get .jar file from repo
 
 Navigate to [Releases](https://github.com/highsource/jsonix-schema-compiler/releases) page.
+
 Access latest release
+
 Download jsonix-schema-compiler-full-<VERSION>.jar
 
 # Run Docker image with OpenJDK8 to run the compiler jar
 
 Copy the jsonix-schema-compiler-full-<VERSION>.jar and the .xsd schema file into the same directory
+
 Navigate to the directory
+
 Run the following command to start the Docker container that will have a mount bind
 - `$ docker run --rm -v "$(pwd)":/jsonix/ -w /jsonix eclipse-temurin:8-jre java -jar jsonix-schema-compiler-full-<VERSION>.jar -p <NAME> **.xsd`
 
