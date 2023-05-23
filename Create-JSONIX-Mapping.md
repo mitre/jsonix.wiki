@@ -17,8 +17,7 @@ Run the following command to start the Docker container that will have a mount b
 
 ## Resulting <NAME>.js
 
-The js file created from the command is accessible in the directory the .jar and .xsd were copied to. It is a module factory. The only part required for using the marshalling and unmarshalling commands is the object the factory returns.
-Copy the object and rename using best practices.
+The js file created from the command is accessible in the directory the .jar and .xsd were copied to. It is a module factory.
 
 <details><summary><h3>Example</h3></summary>
 
