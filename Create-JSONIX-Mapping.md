@@ -1,18 +1,14 @@
 # Get .jar file from repo
 
-Navigate to [Releases](https://github.com/highsource/jsonix-schema-compiler/releases) page.
-
-Access latest release
-
-Download jsonix-schema-compiler-full-<VERSION>.jar
+Navigate to [Releases](https://github.com/highsource/jsonix-schema-compiler/releases) page.  
+Access latest release.  
+Download jsonix-schema-compiler-full-<VERSION>.jar. 
 
 # Run Docker image with OpenJDK8 to run the compiler jar
 
-Copy the jsonix-schema-compiler-full-<VERSION>.jar and the .xsd schema file into the same directory
-
-Navigate to the directory
-
-Run the following command to start the Docker container that will have a mount bind
+Copy the jsonix-schema-compiler-full-<VERSION>.jar and the .xsd schema file into the same directory.  
+Navigate to the directory.  
+Run the following command to start the Docker container that will have a mount bind.  
 - `$ docker run --rm -v "$(pwd)":/jsonix/ -w /jsonix eclipse-temurin:8-jre java -jar jsonix-schema-compiler-full-<VERSION>.jar -p <NAME> **.xsd`
 
 ### Example
@@ -21,8 +17,7 @@ Run the following command to start the Docker container that will have a mount b
 
 ## Resulting <NAME>.js
 
-The js file created from the command is accessible in the directory the .jar and .xsd were copied to. It is a module factory.
-
+The js file created from the command is accessible in the directory the .jar and .xsd were copied to. It is a module factory.  
 <details><summary><h3>Example</h3></summary>
 
 ```js
